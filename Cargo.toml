@@ -1,0 +1,15 @@
+[package]
+name = "rust-mysql-query-builder"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "rust_mysql_query_builder"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = ["php-extension"]
+php-extension = ["dep:ext-php-rs"]
+
+[dependencies]
+ext-php-rs = { version = "0.15.15", optional = true }
