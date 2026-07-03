@@ -1,7 +1,7 @@
 # PHP/Rust MySQL Query Builder
 
 Rust MySQL Query Builder is an experimental Rust port of the PHP query builder in
-[`php/`](php/). It uses [`ext-php-rs`](https://crates.io/crates/ext-php-rs) to
+[`rkr/php-mysql-query-builder`](https://packagist.org/packages/rkr/php-mysql-query-builder). It uses [`ext-php-rs`](https://crates.io/crates/ext-php-rs) to
 expose native PHP classes while keeping the existing PHP-facing database API
 usable through a thin adapter.
 
